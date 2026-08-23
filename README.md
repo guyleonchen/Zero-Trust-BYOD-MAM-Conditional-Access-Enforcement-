@@ -18,16 +18,11 @@ A hands-on Microsoft lab demonstrating how organisational data can be protected 
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A["Unmanaged iPhone"] --> B["Microsoft Outlook"]
-    B --> C["Conditional Access"]
-    C --> D["Require app protection"]
-    D --> E["Intune MAM policy"]
-    E --> F["Protected organisational data"]
-    A --> G["Unmanaged browser or app"]
-    G --> H["Access blocked"]
-```
+<p align="center">
+  <img src="./architecture-overview.png"
+       alt="Architecture showing protected Outlook access and blocked unmanaged paths for a BYOD iPhone"
+       width="1000">
+</p>
 
 ## Scenario
 
