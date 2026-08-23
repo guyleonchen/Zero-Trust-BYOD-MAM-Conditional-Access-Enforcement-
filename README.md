@@ -83,7 +83,7 @@ The lab validated that Microsoft 365 data could be accessed securely through a p
 
 ## Technical Documentation
 
-[View the full technical documentation (PDF)](https://github.com/guyleonchen/Zero-Trust-BYOD-MAM-Conditional-Access-Enforcement-/blob/main/Lab12%20Zero%20Trust%20BYOD%20(MAM%20%2B%20Conditional%20Access%20Enforcement).pdf)
+[View the full technical documentation (PDF)](https://github.com/guyleonchen/Zero-Trust-BYOD-MAM-Conditional-Access/blob/main/Lab12%20Zero%20Trust%20BYOD%20(MAM%20%2B%20Conditional%20Access%20Enforcement).pdf)
 
 ---
 
